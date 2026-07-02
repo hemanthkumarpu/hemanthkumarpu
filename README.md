@@ -1,5 +1,5 @@
-# 💫 About Me:
-👋 Hi, I'm Hemanth Kumar, an MCA student and aspiring Software Engineer. <br>I specialize in Full-Stack Development using React.js, Node.js, Express.js, and MongoDB. <br>I'm passionate about building AI-powered applications, solving coding challenges, <br>and continuously learning new technologies.
+# About Me:
+Hi, I'm Hemanth Kumar, an MCA student and aspiring Software Engineer. <br>I specialize in Full-Stack Development using React.js, Node.js, Express.js, and MongoDB. <br>I'm passionate about building AI-powered applications, solving coding challenges, <br>and continuously learning new technologies.
 
 
 ## 🌐 Socials:
